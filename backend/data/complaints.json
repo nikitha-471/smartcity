@@ -1,0 +1,18 @@
+[
+  {
+    "id": "e2950a04-3ecd-4e5b-8d3b-cd4a628e8d3c",
+    "status": "Pending",
+    "title": "Pothole on Main Street",
+    "description": "Large pothole near the park",
+    "location": "Main Street",
+    "createdAt": "2025-11-27T09:38:34.270Z"
+  },
+  {
+    "id": "a96851c0-70e5-4943-82af-e6739f185bad",
+    "status": "Pending",
+    "title": "Pothole on Main Street",
+    "description": "Large pothole near the park",
+    "location": "Main Street",
+    "createdAt": "2025-11-27T09:42:02.223Z"
+  }
+]
